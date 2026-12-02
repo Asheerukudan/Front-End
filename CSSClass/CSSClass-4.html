@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .text{
+            padding: 30px;
+            font-size: 30px;
+            font-weight: bold;
+            background: linear-gradient(to top right, black, yellow, blue);
+            background-clip: text;
+            color: transparent;
+        }
+        /* variable - Data container */
+
+        :root{
+            --colr1: red;
+            --colr2: blue;
+        }
+        .container{
+            padding:30px;
+            background:var(--colr1)
+        }
+    </style>
+
+</head>
+<body>
+    <div class="text">Lorem, ipsum dolor.</div>
+    <div class="container">Lorem, ipsum dolor.</div>
+    
+</body>
+</html>

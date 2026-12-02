@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        body{
+            margin: 0;
+            background-color: var(--bgc);
+        }
+        :root{
+            --bgc: #16072b;
+
+        }
+        .flexContainer{
+            min-height: 800px;
+            display: flex;
+            border: 3px solid black;
+            border-radius: 0;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            /* position:relative; */
+        }
+
+        .Card{
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            height: 200px;
+            width: 400px;
+            background-color: var(--bgc);
+            color: whitesmoke;
+            font-size: 15px;
+            border: 2px solid rgba(000, 000, 175, 0.451);
+            border-radius: 9px;
+            text-align: left;
+            text-decoration: none;
+            padding: 15px;
+        }
+        a{
+            text-decoration: none;
+            color: blue;
+        }
+        .font-awesome{
+            background-color: rgba(96, 109, 121, 0.681);
+            height: 10px;
+            width: 10px;
+            padding: 10px;
+            margin: 50px 10px ;
+            border-radius: 10px;
+            color: blue;
+        }
+        .messageIcon{
+            color: white;
+            position:absolute;
+            top: 74%;
+            right: 5%;
+            font-size: 20px;
+            height: 40px;
+            width: 40px;
+            background-color: rgba(0, 0, 255, 0.899);
+            padding: 10px;
+            text-align: center;
+            border-radius: 50%;
+        }
+       
+        
+    </style>
+</head>
+<body>
+
+    <div class="flexContainer">
+        <div class="Card"> 
+            <span class="font-awesome"><i class="fa-solid fa-magnifying-glass" ></i> </span><br>
+            <p> SEO SERVICES</p>
+            <p>Search Engine optimazation Service</p>
+            <a href="#">Learn More</a>
+        </div>
+        <div class="Card">
+                  <span class="font-awesome"> <i class="fa-sharp-duotone fa-solid fa-palette"> </i></span> <br>
+            <p> GRAPHIC DESIGN</p>
+            <p>Graphic Design Service</p>
+            <a href="#">Learn More</a>
+
+        </div>
+        <div class="Card">
+            <span class="font-awesome"> <i class="fa-solid fa-globe"></i></span>  <br>
+            <p> DOMAIN REGISTRATION</p>
+            <p>Domain Name registration and Renewal</p>
+            <a href="#">Learn More</a></div>
+        <div class="Card">     
+            <span class="font-awesome"> <i class="fa-solid fa-cloud"></i></span>   <br>
+            <p> WEB HOSTING</p>
+            <p>Website hosting services</p>
+            <a href="#">Learn More</a></div>
+        <div class="Card">       <span class="font-awesome"> <i class="fa-solid fa-user-plus"></i> </span>  <br>
+            <p> PRIVATE TRAINING</p>
+            <p>One-on-one/ Private technology Training </p>
+            <a href="#">Learn More</a></div>
+        <div class="Card">
+            <span class="font-awesome"> <i class="fa-solid fa-code"> </i> </span>
+            <br>
+            <p> WEB DESIGN AND DEVELOPMENT </p>
+            <p> Professional website design and development</p>
+            <a href="#">Learn More</a></div>
+        </div>
+        <footer class="messageIcon">
+        <i class="fa-solid fa-message"></i>
+        </footer>
+    </div>
+    
+</body>
+</html>
