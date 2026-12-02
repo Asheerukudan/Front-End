@@ -1,101 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login_Form</title>
     <style>
-        :root{
+        :root {
             --bgc: rgba(219, 216, 216, 0.564);
         }
-      *{box-sizing: border-box;}
-        
-        .Container_parent{
-          padding: 15px;
-          font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-          z-index: 3;
-        
+
+        * {
+            box-sizing: border-box;
+        }
 
     
+
+       .Container_parent {
+            padding: 7px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            width: 40%;
+            margin: 0 auto;
+            border: 2px solid #ddd;
+        
+            
         }
-        h1{
+
+        h1 {
             text-align: center;
         }
-        input[type=text], input[type=password]{
+
+        input[type=text],
+        input[type=password] {
             width: 100%;
             padding: 15px;
             margin: 5px 0 22px 0;
             border: none;
-            display: inline-block;
             background: rgba(173, 216, 230, 0.4);
         }
-        input[type=text]:focus, input[type=password]:focus{
+
+        input[type=text]:focus,
+        input[type=password]:focus {
             background-color: #ddd;
             outline: none;
 
         }
-        button{
-            background-color:blue;
+
+        button {
+            background-color: #ccc;
             width: 100%;
             padding: 12px 22px;
             border: none;
             cursor: pointer;
-            &:hover{
-             opacity: 0.4;
+
+            &:hover {
+                opacity: 0.4;
 
             }
         }
-        .registration{
-        
+
+        .registration {
+
             text-decoration: none;
             text-align: center;
             color: blue;
             margin: 5px 0 22px 0;
-         
+
         }
-        footer{
+
+        footer {
             color: whitesmoke;
             width: 100%;
             background: blue;
             text-align: center;
             padding: 9px;
+            margin: 0;
         }
-
     </style>
 </head>
-<body>
-    
-        <form action=""  style="border:2px solid #ccc">
 
-            <div class="Container_parent">
+<body>
+
+    <form action="">
+
+        <div class="Container_parent">
             <h1> Welcome Back!</h1>
 
             <label for="Email">Email</label>
-            <input type="text" name="Email" id="" placeholder="info@alliedappliance.com" required> 
+            <input type="text" name="Email" id="" placeholder="Info@alliedappliance.com" required>
 
 
             <label for="PSWD">Password</label>
             <input type="text" name="Email" id="" placeholder="Password " required>
 
-            <br> 
+            <br>
             <br>
 
             <button type="submit" class="submit">SUBMIT</button>
-             <p class="registration">Register Now!<a href=""></a></p>
-            
-        
-         </div>
-         <div>
-                   <footer>
-            <p>DoubleTech
-                <br>
-                Master Digital skill for Tomorrow's innovation 
-            </p>
-         </footer>
-         </div>
-        
-        </form>
-     
+            <p class="registration">Register Now!<a href=""></a></p>
+ 
+            <footer>
+                <p>DoubleTech
+                    <br>
+                    Master Digital skill for Tomorrow's innovation
+                </p>
+            </footer>
+
+        </div>
+
+    </form>
+
 
 </body>
+
 </html>
