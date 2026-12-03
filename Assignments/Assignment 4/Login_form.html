@@ -26,6 +26,20 @@
             
         }
 
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .Container_parent {
+            padding: 15px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+           
+
+
+
+        }
+
         h1 {
             text-align: center;
         }
@@ -48,6 +62,7 @@
 
         button {
             background-color: #ccc;
+            background-color: blue;
             width: 100%;
             padding: 12px 22px;
             border: none;
@@ -81,14 +96,19 @@
 
 <body>
 
-    <form action="">
+
+  
+    <form action="" style="border:2px solid #ccc">
+
 
         <div class="Container_parent">
             <h1> Welcome Back!</h1>
 
             <label for="Email">Email</label>
+
             <input type="text" name="Email" id="" placeholder="Info@alliedappliance.com" required>
 
+        
 
             <label for="PSWD">Password</label>
             <input type="text" name="Email" id="" placeholder="Password " required>
@@ -98,8 +118,8 @@
 
             <button type="submit" class="submit">SUBMIT</button>
             <p class="registration">Register Now!<a href=""></a></p>
- 
-            <footer>
+
+              <footer>
                 <p>DoubleTech
                     <br>
                     Master Digital skill for Tomorrow's innovation
