@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .elt-1{
+            padding: 40px;
+            background:orange;
+            animation:ani_1 10s infinite;
+        }
+
+        @keyframes ani_1 {
+            0%{background: red; border-radius: 0;}  
+            50%{ background: black;}  
+            100%{background: blue; border-radius: 50px;}
+        }
+
+        /*  */
+        .elt-2{
+            width:50px;
+            background: orangered;
+            margin:40px auto;
+            transition:1s;
+            transform: rotate(180deg);
+            transform: scale(1);
+            height: 50px;
+        }
+        .elt-2:hover{
+            transform: scale(2);
+            border-radius: 40px;
+            /* width:300px; */
+        }
+
+        .spinner{
+            width:30px;
+            margin:40px auto;
+            height: 30px;
+            border:3px solid rgba(0, 0, 255, 0.0);
+            border-radius:50%;
+            border-top-color:blue;
+            border-bottom-color:blue;
+            animation:spin 1s infinite linear
+        }
+        @keyframes spin{
+            100%{transform:rotate(360deg)}
+        }
+
+        .sq{
+            width:30px;
+            margin:40px auto;
+            height: 30px;
+            border:2px inset red;
+            transform: rotate(45deg);
+            animation:sq 4s linear infinite
+        }
+         .container{
+            background-color: #000;
+            padding: 20px;
+        }
+        @keyframes sq {
+            25%{
+                border: 2px inset transparent;
+                border-top-color: #fff;
+            }
+            50%{
+                border: 2px inset transparent;
+                border-right-color: #fff;
+            }
+            75%{
+                border: 2px inset transparent;
+                border-bottom-color: #fff;
+            }
+            100%{
+                border: 2px inset transparent;
+                border-left-color: #fff;
+            }
+        }
+        .circle2{
+             width:30px;
+            margin:40px auto;
+            height: 30px;
+            background: orange;
+            border-radius: 50%;
+            animation:loader 1s linear infinite
+        }
+        @keyframes loader {
+            0%,100%{transform: scale(0.3);}
+            50%{transform: scale(1);}
+        }
+    </style>
+</head>
+<body>
+    <div class="elt-1"></div>
+    <div class="elt-2"> TEXT</div>
+    <div class="spinner"></div>
+    <div class="container">
+        <div class="sq"></div>
+    </div>
+    <div class="circle2 "></div>
+
+
+    <!-- RWD -->
+     <div class="demo"></div>
+     <div class="demo2"></div>
+
+     <style>
+        .demo{
+            padding:40px;
+            background: red;
+            @media screen and (min-width:450px) and (max-width:1000px) {
+                background: blue;
+            }
+            @media screen and (min-width:1001px) {
+                background: green;                
+            }
+
+        }
+        .demo2{
+            padding: 30px;
+            background: yellow;
+            display: block;
+            @media screen and (min-width:450px) {
+                display: none;
+            }
+        }
+     </style>
+
+</body>
+</html>
