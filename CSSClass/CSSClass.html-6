@@ -1,24 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amination</title>
     <style>
-        .elt-1{
+        .elt-1 {
             padding: 40px;
             background: orange;
             animation: ani_1 10s infinite;
 
         }
 
-        @keyframes ani_1{
-            0%{background-color: red;  border-radius: 0;}
-            50%{background-color: black;}
-            100%{background-color: blue; border-radius: 50px;}
+        @keyframes ani_1 {
+            0% {
+                background-color: red;
+                border-radius: 0;
+            }
+
+            50% {
+                background-color: black;
+            }
+
+            100% {
+                background-color: blue;
+                border-radius: 50px;
+            }
         }
-        .elt-2{
-            width: 100px ;
+
+        .elt-2 {
+            width: 100px;
             height: 100px;
             background-color: #ccc;
             margin: 40px auto;
@@ -26,60 +38,73 @@
             transition: 3s;
             transform: rotate(45deg);
         }
-        .elt-2:hover{
+
+        .elt-2:hover {
             border-radius: 40px;
-            transform: scale(2,1);
+            transform: scale(2, 1);
             width: 300px;
 
         }
-        .spiner{
+
+        .spiner {
             width: 80px;
             height: 80px;
             background: transparent;
             border: 20px solid blue;
             border-radius: 60px;
-            border-top: 20px solid red ;
-            border-bottom: 20px solid red ;
+            border-top: 20px solid red;
+            border-bottom: 20px solid red;
             margin: 20px auto;
             animation: spin 2s infinite;
         }
-        @keyframes spin{
-            100%{transform: rotate(360deg);}
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
         }
-        .sq{
+
+        .sq {
             width: 50px;
             margin: 40px auto;
             height: 50px;
             border: 2px inset red;
             transform: rotate(45deg);
             animation: sq 3s linear infinite;
-            
+
 
         }
-        @keyframes sq{
-            25%{
-                border: 2px inset transparent;
-                border-top-color: #fff;
-            }
-            50%{
-                border: 2px inset transparent;
-                border-top-color: #fff;
-            }
-            75%{
-                border: 2px inset transparent;
-                border-top-color: #fff;
-            }
-            100%{
+
+        @keyframes sq {
+            25% {
                 border: 2px inset transparent;
                 border-top-color: #fff;
             }
 
+            50% {
+                border: 2px inset transparent;
+                border-right-color: #fff;
+            }
+
+            75% {
+                border: 2px inset transparent;
+                border-bottom-color: #fff;
+            }
+
+            100% {
+                border: 2px inset transparent;
+                border-left-color: #fff;
+            }
+
         }
-        .Container{
+
+        .Container {
             background-color: #000;
-            padding: 20px;;
+            padding: 20px;
+            ;
         }
-        .circle2{
+
+        .circle2 {
             width: 30px;
             height: 30px;
             margin: 40px auto;
@@ -88,9 +113,41 @@
             animation: loader 2s linear infinite;
 
         }
-        @keyframes loader{
-            0%, 100% {transform: scale(0.3);}
-            50%{transform: scale(1);}
+
+        @keyframes loader {
+
+            0%,
+            100% {
+                transform: scale(0.3);
+            }
+
+            50% {
+                transform: scale(1);
+            }
+        }
+
+        .demo {
+            padding: 40px;
+            background: red;
+
+            @media screen and (min-width:450px) and (max-width:1000px) {
+                background: blue;
+            }
+
+            @media screen and (min-width:1001px) {
+                background: green;
+            }
+
+        }
+
+        .demo2 {
+            padding: 30px;
+            background: yellow;
+            display: block;
+
+            @media screen and (min-width:450px) {
+                display: none;
+            }
         }
     </style>
 </head>
@@ -104,10 +161,20 @@
     <div class="Container">
 
         <div class="sq">Nigeria</div>
-        
+
     </div>
     <div class="circle2"></div>
-    <!--  -->
+
+    <!-- RWD -->
     <div class="demo"></div>
+    <div class="demo2"></div>
+
+
+
+
+
+
+
 </body>
+
 </html>

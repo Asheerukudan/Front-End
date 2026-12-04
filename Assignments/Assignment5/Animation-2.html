@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation_transition</title>
+    <style>
+        body{
+            background-color: #333;
+        }
+        .box{
+            width: 300px;
+            height: 300px;
+            background-color: whitesmoke;
+            position: relative;
+            top: 200px;
+            margin: auto;
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+        }
+        .box:hover{
+            background-color: red;
+            border-radius: 50%;
+            transform: rotate(360deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="box"> hi</div>
+</body>
+</html>

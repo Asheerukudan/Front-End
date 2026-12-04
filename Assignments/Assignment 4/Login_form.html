@@ -34,14 +34,28 @@
         .Container_parent {
             padding: 15px;
             font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-           
-
+        
+            
+               @media screen and (min-width:200px) and (max-width:1023px) {
+            width:50%;
+            background-color: #ddd;
+            display: block;
+            float: none;
+        }
+        @media screen and (min-width:1024px){
+            width:40%;
+        }
+      
 
 
         }
 
         h1 {
             text-align: center;
+            @media screen and (min-width:100px) and (max-width:600px) {
+                font-size: 1rem;
+            }
+             /* font-size: clamp(1rem, 7vw + 1rem, 5rem); */
         }
 
         input[type=text],
@@ -91,6 +105,8 @@
             padding: 9px;
             margin: 0;
         }
+     
+     
     </style>
 </head>
 
@@ -102,7 +118,7 @@
 
 
         <div class="Container_parent">
-            <h1> Welcome Back!</h1>
+            <h1>Welcome Back</h1>
 
             <label for="Email">Email</label>
 
